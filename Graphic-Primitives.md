@@ -1,3 +1,7 @@
+# XGLCD Arduino Library Function Reference
+
+## Graphic Primitives
+
 ### Draw a single pixel
 
 Draws a single Pixel of 'color' at coordinates 'x,y'
