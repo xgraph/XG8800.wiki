@@ -58,6 +58,8 @@ Draws a line of 'length' in 'color' starting from coordinate 'x,y' with an 'angl
 
 `void drawLineAngle(int16_t x, int16_t y, int16_t angle, uint16_t start, uint16_t length, uint16_t color, int offset)`
 
+`void roundGaugeTicker(uint16_t x, uint16_t y, uint16_t r, int from, int to, float dev,uint16_t color)`
+
 * x: horizontal position (0 -> MAX_WIDTH-1)
 * y: vertical position (0 -> MAX_HEIGHT-1)
 * angle: the angle in degrees (0 -> 359), counter clockwise, 0 degrees is East
