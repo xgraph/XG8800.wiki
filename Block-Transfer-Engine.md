@@ -2,7 +2,7 @@
 
 The RA8875 (5.0" and 9.0" XG8800) has a block transfer engine which can be used to move blocks of video memory.
 
-`void BTE_move(int16_t SourceX, int16_t SourceY, int16_t Width, int16_t Height, int16_t DestX, int16_t DestY, uint8_t SourceLayer, uint8_t DestLayer,bool Transparent, uint8_t ROP, bool Monochrome, bool ReverseDir)'
+`void BTE_move(int16_t SourceX, int16_t SourceY, int16_t Width, int16_t Height, int16_t DestX, int16_t DestY, uint8_t SourceLayer, uint8_t DestLayer,bool Transparent, uint8_t ROP, bool Monochrome, bool ReverseDir)`
 
 * move a rectangular block from any area of the memory (eg. layer 1) to any other (eg layer 2)
 * move with transparency - note THE TRANSPARENT COLOUR IS THE TEXT FOREGROUND COLOUR
