@@ -61,3 +61,15 @@ Clears independent of the selected LCD resolution or color depth the complete vi
 
 * full: FALSE: clear current window
 * full: TRUE: clear full window
+
+### Fill the active window video memory
+
+`void fillWindow(uint16_t color)`
+
+Fill the complete active window with 'color'.
+
+### Clear screen
+
+`void clearScreen(uint16_t color)`
+
+Fill the complete visible screen with 'color'.
