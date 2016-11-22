@@ -1,5 +1,5 @@
 [Home](https://github.com/xgraph/xg8800/wiki)
-+ XGLCD Arduino Library Reference 
++ XGLCD Library Reference 
  + [Display and Windows](https://github.com/xgraph/xg8800/wiki/Display and Windows)
  + [Graphic Primitives](https://github.com/xgraph/xg8800/wiki/Graphic Primitives)
  + [Text and Fonts](https://github.com/xgraph/xg8800/wiki/Text and Fonts)
