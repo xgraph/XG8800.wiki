@@ -1,1 +1,3 @@
-Text
+The print stream is used to put text on the display. So you can use tft.print() and tft.println().
+
+Below you'll find a whole list of functions to select fonts, define line & character spacing and control the cursor position. External fonts are included as C source files. There are several fonts included with the library and users can convert computer fonts with a conversation tool. The RA8875 driver (used in the 5.0" and 9.0" XG8800) also has a build-in 'internal' font and a RAM area to store one user font. The advantages of those build-in fonts is that they render quicker. 
