@@ -84,3 +84,9 @@ Fill the complete active window with 'color'.
 
 Fill the complete visible screen with 'color'.
 
+### Enable/disable sleep mode
+
+`void sleep(boolean sleep)`
+
+* sleep: TRUE: switch the LCD in sleep mode & switch off the backlight
+* sleep: FALSE: enable the LCD and switch the backlight on
