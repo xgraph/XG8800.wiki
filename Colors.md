@@ -1,3 +1,40 @@
+### Set the foreground color
+
+`void setForegroundColor(uint16_t color)`
+
+`void setForegroundColor(uint8_t R,uint8_t G,uint8_t B)`
+
+* color: RGB565 foreground colors used for all drawing functions
+* R: 8-bit RED
+* G: 8-bit GREEN
+* B: 8-bit BLUE
+
+### Set the background color
+
+`void setBackgroundColor(uint16_t color)`
+
+`void setBackgroundColor(uint8_t R,uint8_t G,uint8_t B)`
+
+* color: RGB565 background colors used for all drawing functions
+* R: 8-bit RED
+* G: 8-bit GREEN
+* B: 8-bit BLUE
+
+This will automatically switch off transparency.
+
+### Set the transparent background color
+
+`void setTransparentColor(uint16_t color)`
+
+`void setTransparentColor(uint8_t R,uint8_t G,uint8_t B)`
+
+* color: RGB565 transparent background color
+* R: 8-bit RED
+* G: 8-bit GREEN
+* B: 8-bit BLUE
+
+This will automatically switch transparency on.
+
 ### Set the text color and background color
 
 `void XGLCD::setTextColor(uint16_t fcolor, uint16_t bcolor)`
@@ -12,3 +49,18 @@ This will automatically disable transparency.
 `void XGLCD::setTextColor(uint16_t fcolor)`
 
 * fcolor: RGB565 foreground color for text
+
+### Set the color depth
+
+`void setColorBpp(uint8_t colors)`
+
+* colors: 8: set 256 color depth
+* colors: 16: set 64k color depth
+
+The default for all XG8800 LCD is a 64k color depth. If layers are needed (RA8875 only), this is only possible with a 256 color depth due to the limited amount of display RAM and 800x600 resolution.
+
+### Get the color depth
+
+`uint8_t getColorBpp(void)`
+
+Return the current color depth, either 8 or 16.
