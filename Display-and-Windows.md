@@ -1,3 +1,52 @@
+### Switch display driver on/off
+
+`void displayOn(boolean on)`
+
+* on: TRUE: switches display driver on
+* on: FALSE: switches display driver off
+
+### Get the display width & height
+
+`void width(bool absolute)`
+
+`void height(bool absolute)`
+
+* absolute: TRUE: returns the physical dimension of the display
+* absolute: FALSE: returns the rotation dependant dimension
+
+### Change the rotation of the display
+
+`void setRotation(uint8_t rotation)`
+
+* rotation: 0: default
+* rotation: 1: 90 degrees rotated counter clockwise
+* rotation: 2: upside down
+* rotation: 3: 90 degrees rotated clockwise
+
+### Get current rotation
+
+`uint8_t getRotation()`
+
+Return value: see setRotation()
+
+### Sets the borders of the active window
+
+Sets the active window to the complete screen
+
+`void XGLCD::setActiveWindow(void)`
+
+Sets the active window between two coordinate pairs
+
+`void setActiveWindow(int16_t XL,int16_t XR ,int16_t YT ,int16_t YB)`
+
+`void getActiveWindow(int16_t &XL,int16_t &XR ,int16_t &YT ,int16_t &YB)`
+
+* XL: horizontal left border
+* XR: horizontal right border
+* YT: vertical top border
+* YB: vertical bottom border
+
+
 ### Clear the complete video memory
 
 Clears independent of the selected LCD resolution or color depth the complete video memory. The video memory might contain several video buffers, all of them are cleared.
