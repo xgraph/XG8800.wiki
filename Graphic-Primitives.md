@@ -106,7 +106,7 @@ Draws an open or filled rectangle of 'height' and 'width' in 'color' starting at
 
 Draws an open or filled rectangle in the active color between the coordinates 'x0/y0' and 'x1/y1'.
 
-`void XGLCD::drawRect(int16_t x0, int16_t y0, int16_t x1, int16_t y1)`
+`void drawRect(int16_t x0, int16_t y0, int16_t x1, int16_t y1)`
 
 `void fillRect(int16_t x0, int16_t y0, int16_t x1, int16_t y1)`
 
@@ -115,6 +115,65 @@ Draws an open or filled rectangle in the active color between the coordinates 'x
 * x1: second coordinate horizontal position (0 -> MAX_WIDTH-1)
 * y1: second coordinate vertical position (0 -> MAX_HEIGHT-1)
 * color: active color
+
+### Draw a rounded rectangle
+`void drawRoundRect(int16_t x, int16_t y, int16_t w, int16_t h, int16_t r, uint16_t color)`
+
+`void fillRoundRect(int16_t x, int16_t y, int16_t w, int16_t h, int16_t r, uint16_t color)`
+
+* x: starting point horizontal position (0 -> MAX_WIDTH-1)
+* y: starting point vertical position (0 -> MAX_HEIGHT-1)
+* w: width of the rectangle
+* h: width of the rectangle
+* r: radius of the rounded corner
+* color: RGB565 or RGB332
+
+`void drawRoundRect(int16_t x0, int16_t y0, int16_t x1, int16_t y1)`
+
+`void fillRoundRect(int16_t x0, int16_t y0, int16_t x1, int16_t y1)`
+
+* x0: first coordinate horizontal position (0 -> MAX_WIDTH-1)
+* y0: first coordinate vertical position (0 -> MAX_HEIGHT-1)
+* x1: second coordinate horizontal position (0 -> MAX_WIDTH-1)
+* y1: second coordinate vertical position (0 -> MAX_HEIGHT-1)
+* color: active color
+The radius is fixed to 2.
+
+
+### Draw a triangle
+
+` void drawTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, uint16_t color)`
+
+` void fillTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, uint16_t color)`
+
+* x0: x location of the first point of the triangle bottom left
+* y0: y location of the first point of the triangle bottom left
+* x1: x location of the second point of the triangle middle top
+* y1: y location of the second point of the triangle middle top
+* x2: x location of the third point of the triangle bottom right
+* y2: y location of the third point of the triangle bottom right
+
+### Draw quadrilater by connecting 4 points
+
+`void drawQuad(int16_t x0, int16_t y0,int16_t x1, int16_t y1,int16_t x2, int16_t y2,int16_t x3, int16_t y3, uint16_t color)`
+
+`void fillQuad(int16_t x0, int16_t y0,int16_t x1, int16_t y1,int16_t x2, int16_t y2, int16_t x3, int16_t y3, uint16_t color, bool triangled)'
+
+* x0/x1/x2/x3: x coordinates of the 4 points
+* y0/y1/y2/y3: y coordinates of the 4 points
+* color: RGB565 or RGB332 color
+* triangled: TRUE: higher accuracy but slower drawing
+
+### Draw a polygon
+
+`void drawPolygon(int16_t cx, int16_t cy, uint8_t sides, int16_t diameter, float rot, uint16_t color)`
+
+* cx: horizontal center point of the polygon
+* cy: vertical center point of the polygon
+* sides: the number of sides (minimum for a polygon is 3)
+* diameter: diameter of the polygon
+* rot: angle rotation of the polygon (0 ... 359 degrees counter clockwise EAST = 0)
+* color: RGB565 or RGB332 color
 
 ### Draw a circle
 
@@ -133,6 +192,33 @@ Draws an open or filled circle in 'color' with a given center point 'x/y' and ra
 * r: radius of the circle in pixels
 * color: RGB565 or RGB332 or active color
 
+### Draw an ellipse
+
+`void drawEllipse(int16_t xCenter, int16_t yCenter, int16_t longAxis, int16_t shortAxis, uint16_t color) `
+
+`void fillEllipse(int16_t xCenter, int16_t yCenter, int16_t longAxis, int16_t shortAxis, uint16_t color)`
+
+* x: horizontal coordinate of center
+* y: vertical coordinate of center
+* longAxis: length of the longest axis in pixels
+* shortAxis: length of the shortest axis in pixels
+* color: RGB565 or RGB332 color
+
+### Draw a curve
+
+`void drawCurve(int16_t xCenter, int16_t yCenter, int16_t longAxis, int16_t shortAxis, uint8_t curvePart, uint16_t color) `
+
+`void fillCurve(int16_t xCenter, int16_t yCenter, int16_t longAxis, int16_t shortAxis, uint8_t curvePart, uint16_t color)`
+
+* x: horizontal coordinate of center
+* y: vertical coordinate of center
+* longAxis: length of the longest axis in pixels
+* shortAxis: length of the shortest axis in pixels
+* curvePart: cuver to draw clockwise 0 = 180-270 / 1 = 270-0 / 2 = 0-90 / 3 = 90-180
+* color: RGB565 or RGB332 color
+
+
+
 ### Draw a pixel mesh
 
 `void drawMesh(int16_t x, int16_t y, int16_t w, int16_t h, uint8_t spacing, uint16_t color)`
@@ -143,4 +229,3 @@ Draws an open or filled circle in 'color' with a given center point 'x/y' and ra
 * h: height
 * spacing: the spacing in between the mesh
 * color: the color used for all pixels in the mesh
-
