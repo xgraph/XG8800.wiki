@@ -5,6 +5,16 @@
 * on: TRUE: switches display driver on
 * on: FALSE: switches display driver off
 
+### Set the backlight
+
+`void backlight(boolean on)`
+
+* on: enables/disables the backlight
+
+`void brightness(uint8_t val)`
+
+* val: sets the brightness level when the backlight is on. Can be changed while the backlight is on to dim the backlight. (0 ... 255)
+
 ### Get the display width & height
 
 `void width(bool absolute)`
@@ -73,3 +83,4 @@ Fill the complete active window with 'color'.
 `void clearScreen(uint16_t color)`
 
 Fill the complete visible screen with 'color'.
+
