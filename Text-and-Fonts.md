@@ -76,7 +76,7 @@ If the font is scaled it will use the scaled values.
 
 The cursor is only visible when the RA8875 internal font is used.
 
-### Change the cursor blink rate
+### Change the cursor blink rate (RA8875 only)
 
 `void setCursorBlinkRate(uint8_t rate)`
 
