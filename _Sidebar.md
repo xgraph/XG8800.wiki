@@ -6,4 +6,5 @@
 + [Touchscreen](https://github.com/xgraph/xg8800/wiki/Touchscreen)
 + [Scrolling](https://github.com/xgraph/xg8800/wiki/Scrolling)
 + [Layers](https://github.com/xgraph/xg8800/wiki/Layers)
-+ + [Block Transfer Engine](https://github.com/xgraph/xg8800/wiki/Block Transfer Engine)
++ test
+* [Block Transfer Engine](https://github.com/xgraph/xg8800/wiki/Block Transfer Engine)
