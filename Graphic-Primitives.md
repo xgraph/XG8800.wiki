@@ -132,3 +132,15 @@ Draws an open or filled circle in 'color' with a given center point 'x/y' and ra
 * y0: center point vertical position (0 -> MAX_HEIGHT-1)
 * r: radius of the circle in pixels
 * color: RGB565 or RGB332 or active color
+
+### Draw a pixel mesh
+
+`void drawMesh(int16_t x, int16_t y, int16_t w, int16_t h, uint8_t spacing, uint16_t color)`
+
+* x: horizontal start position
+* y: vertical start position
+* w: width
+* h: height
+* spacing: the spacing in between the mesh
+* color: the color used for all pixels in the mesh
+
