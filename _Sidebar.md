@@ -1,5 +1,4 @@
-//Edit <Username> and <Project Name> to reflect your situation
 1.[Home](https://github.com/xgraph/xg8800/wiki)
-+ [<FirstPageName>](https://github.com/xgraph/xg8800/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/xgraph/xg8800/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/xgraph/xg8800/wiki/<ThirdPageName>)
++ [Display and Windows](https://github.com/xgraph/xg8800/wiki/Display and Windows)
++ [Graphic Primitives>](https://github.com/xgraph/xg8800/wiki/Graphic Primitives)
++ [Text](https://github.com/xgraph/xg8800/wiki/Text)
