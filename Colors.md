@@ -4,10 +4,18 @@
 
 `void setForegroundColor(uint8_t R,uint8_t G,uint8_t B)`
 
+`void setColor(uint16_t color)`
+
+`void setColor(uint8_t R, uint8_t G, uint8_t B)`
+
 * color: RGB565 foreground colors used for all drawing functions
 * R: 8-bit RED
 * G: 8-bit GREEN
 * B: 8-bit BLUE
+
+### Get the current foreground color
+
+`uint16_t getColor(void)`
 
 ### Set the background color
 
@@ -22,6 +30,10 @@
 
 This will automatically switch off transparency.
 
+### Get the current background color
+
+`uint16_t getBackColor(void)`
+
 ### Set the transparent background color
 
 `void setTransparentColor(uint16_t color)`
@@ -34,6 +46,14 @@ This will automatically switch off transparency.
 * B: 8-bit BLUE
 
 This will automatically switch transparency on.
+
+### Set background, foreground and transparency color
+
+`void setColor(uint16_t fcolor, uint16_t bcolor, bool bcolorTraspFlag)`
+
+* fcolor: RGB565 foreground colors used for all drawing functions
+* bcolor & bcolorTraspFlag = FALSE: RGB565 background colors used for all drawing functions
+* bcolor & bcolorTraspFlag = TRUE: RGB565 transparent background color
 
 ### Set the text color and background color
 
