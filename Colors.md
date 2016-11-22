@@ -85,3 +85,22 @@ The default for all XG8800 LCD is a 64k color depth. If layers are needed (RA887
 `uint8_t getColorBpp(void)`
 
 Return the current color depth, either 8 or 16.
+
+### Calculate a gradient color
+
+`uint16_t gradient(uint8_t val)`
+
+* val: (0 .. 127)
+* return value: a spectrum starting at blue up to red based on val
+
+### Interpolate two colors
+
+`uint16_t colorInterpolation(uint16_t color1,uint16_t color2,uint16_t pos,uint16_t div)`
+
+`uint16_t colorInterpolation(uint8_t r1,uint8_t g1,uint8_t b1,uint8_t r2,uint8_t g2,uint8_t b2,uint16_t pos,uint16_t div)`
+
+* color1 / color 2: two base colors
+* r1/g1/b1 / r2/g2/b2: two base colors
+* div: number of divisions in between the two colors
+* pos: the position between the two colors
+
