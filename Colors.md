@@ -29,6 +29,7 @@
 * B: 8-bit BLUE
 
 This will automatically switch off transparency.
+If color == VGA_TRANSPARENT then transparency will be switched on.
 
 ### Get the current background color
 
